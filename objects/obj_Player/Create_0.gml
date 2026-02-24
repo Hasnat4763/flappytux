@@ -1,4 +1,3 @@
-is_flying = false;
 is_dead=false;
 _gravity = 0.2;
 _jump_power = -(_gravity * 25);

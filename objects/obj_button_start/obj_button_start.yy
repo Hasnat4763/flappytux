@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sButtonStart",
-    "path":"sprites/sButtonStart/sButtonStart.yy",
+    "name":"sStartButton",
+    "path":"sprites/sStartButton/sStartButton.yy",
   },
   "spriteMaskId":null,
   "visible":true,

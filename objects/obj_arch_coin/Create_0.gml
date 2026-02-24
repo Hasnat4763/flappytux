@@ -1,0 +1,1 @@
+coin_speed = 4;

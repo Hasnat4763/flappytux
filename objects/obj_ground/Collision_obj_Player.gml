@@ -1,0 +1,1 @@
+other.is_dead = true;
